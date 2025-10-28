@@ -1,0 +1,39 @@
+
+
+.text-center {
+  text-align: center;
+}
+
+.card {
+  width: 200px;
+  height: 300px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  font-family: "Zalando Sans SemiExpanded", sans-serif;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.card-box {
+  width: 800px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+
+}
+.icon {
+  width: 100px;
+
+}
+
+.icon-2 {
+  width: 100px;
+  margin-bottom: 35px;
+}
+
+.details {
+  padding-bottom: 10px;
+}
